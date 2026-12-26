@@ -13,7 +13,7 @@ int main() {
     cout << "Name: " << name << endl;
     cout << "Age: " << age << endl;
     cout << "Marks: " << marks << endl;
-    cout << "GrPade: " << grade << endl;
+    cout << "GrPPade: " << grade << endl;
     cout << "Student: " << isStudent << endl;
 
     return 0;
